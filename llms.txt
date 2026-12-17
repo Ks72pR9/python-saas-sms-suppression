@@ -1,0 +1,19 @@
+# python-saas-sms-suppression
+
+> Typed Python service that decides whether a tenant SMS may be sent after lifecycle and suppression checks.
+
+## What this repository proves
+
+User outcome: A typed, testable send decision keeps inactive tenants and suppressed recipients out of the SMS boundary.
+Use case: sms-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiSms().batch_send`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_suppression_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
